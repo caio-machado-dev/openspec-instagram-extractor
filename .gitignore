@@ -1,0 +1,56 @@
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv
+
+# Dados sensíveis
+cookies.txt
+.env
+.env.local
+*.key
+*.pem
+
+# Downloads e arquivos temporários
+downloads/
+videos/
+temp/
+tmp/
+*.tmp
+*.mp4
+*.jpg
+*.jpeg
+*.png
+
+# Logs
+logs/
+*.log
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Build e dist
+dist/
+build/
